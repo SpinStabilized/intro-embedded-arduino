@@ -24,7 +24,7 @@
     &middot;
     <a href="resources/git_basics.md">Git Basics</a>
     &middot;
-    <a href="https://github.com/SpinStabilized/arduino-class-spring-2027/issues/new?template=bug-report.md">Report an Issue</a>
+    <a href="https://github.com/SpinStabilized/intro-embedded-arduino/issues/new?template=bug-report.md">Report an Issue</a>
   </p>
 </div>
 
@@ -136,8 +136,8 @@ Follow these steps to get your board and the course sketches running on your com
    - **Option B — Clone with Git (Recommended if you want easy weekly updates):**
 
      ```bash
-     git clone https://github.com/SpinStabilized/arduino-class-spring-2027.git
-     cd arduino-class-spring-2027
+     git clone https://github.com/SpinStabilized/intro-embedded-arduino.git
+     cd intro-embedded-arduino
      ```
 
      *(New to Git? Read [resources/git_basics.md](resources/git_basics.md).)*
@@ -213,17 +213,17 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
-[ci-shield]: https://img.shields.io/github/actions/workflow/status/SpinStabilized/arduino-class-spring-2027/compile-sketches.yml?style=for-the-badge&label=Sketches
-[ci-url]: https://github.com/SpinStabilized/arduino-class-spring-2027/actions/workflows/compile-sketches.yml
-[license-shield]: https://img.shields.io/github/license/SpinStabilized/arduino-class-spring-2027.svg?style=for-the-badge
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/SpinStabilized/intro-embedded-arduino/compile-sketches.yml?style=for-the-badge&label=Sketches
+[ci-url]: https://github.com/SpinStabilized/intro-embedded-arduino/actions/workflows/compile-sketches.yml
+[license-shield]: https://img.shields.io/github/license/SpinStabilized/intro-embedded-arduino.svg?style=for-the-badge
 [license-url]: LICENSE
-[issues-shield]: https://img.shields.io/github/issues/SpinStabilized/arduino-class-spring-2027.svg?style=for-the-badge
-[issues-url]: https://github.com/SpinStabilized/arduino-class-spring-2027/issues
+[issues-shield]: https://img.shields.io/github/issues/SpinStabilized/intro-embedded-arduino.svg?style=for-the-badge
+[issues-url]: https://github.com/SpinStabilized/intro-embedded-arduino/issues
 [arduino-shield]: https://img.shields.io/badge/Board-Arduino%20Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white
 [arduino-url]: https://docs.arduino.cc/hardware/uno-rev3/
 [arduino-ide-url]: https://www.arduino.cc/en/software
-[bug-report-url]: https://github.com/SpinStabilized/arduino-class-spring-2027/issues/new?template=bug-report.md
-[suggestion-url]: https://github.com/SpinStabilized/arduino-class-spring-2027/issues/new?template=curriculum-suggestion.md
+[bug-report-url]: https://github.com/SpinStabilized/intro-embedded-arduino/issues/new?template=bug-report.md
+[suggestion-url]: https://github.com/SpinStabilized/intro-embedded-arduino/issues/new?template=curriculum-suggestion.md
 
 [Arduino-badge]: https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white
 [Cpp-badge]: https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white
