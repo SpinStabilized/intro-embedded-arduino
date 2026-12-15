@@ -1,0 +1,49 @@
+name: Compile Arduino Sketches
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install arduino-cli
+        uses: arduino/setup-arduino-cli@v2
+
+      - name: Install Arduino AVR core (Uno)
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr
+
+      - name: Compile all sketches
+        run: |
+          set -euo pipefail
+          LIB_FLAG=""
+          if [ -d "./libraries" ]; then
+            LIB_FLAG="--libraries ./libraries"
+          fi
+
+          for sketch in $(find . -name "*.ino" -not -path "./libraries/*"); do
+            dir=$(dirname "$sketch")
+            base=$(basename "$sketch" .ino)
+            folder=$(basename "$dir")
+
+            if [ -f "$dir/.skip-ci" ]; then
+              echo "Skipping $dir (.skip-ci present)"
+              continue
+            fi
+
+            if [ "$base" != "$folder" ]; then
+              echo "ERROR: '$sketch' must sit inside a folder named '$base/'."
+              exit 1
+            fi
+
+            echo "Compiling $dir ..."
+            arduino-cli compile --fqbn arduino:avr:uno --warnings all $LIB_FLAG "$dir"
+          done
