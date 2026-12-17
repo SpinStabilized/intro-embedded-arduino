@@ -20,7 +20,11 @@
     <br />
     <a href="#getting-started">Getting Started</a>
     &middot;
+    <a href="resources/glossary.md">Glossary</a>
+    &middot;
     <a href="resources/troubleshooting.md">Troubleshooting</a>
+    &middot;
+    <a href="resources/pinouts/arduino_uno_pinout.png">Arduino Uno Pinout</a>
     &middot;
     <a href="resources/git_basics.md">Git Basics</a>
     &middot;
@@ -93,7 +97,7 @@ Checkboxes track which weekly modules have been published for the current semest
 ```text
 intro-embedded-arduino/
 ├── .github/                  # Automated sketch compilation & issue templates
-├── resources/                # Course-wide guides (troubleshooting, Git basics)
+├── resources/                # Course-wide guides (glossary, troubleshooting, Git basics)
 ├── week01/                   # Week 1 - Getting Started & Blink
 │   ├── README.md             # Weekly guide, parts list, and lab prompts
 │   ├── docs/                 # Lecture slides (PDF), handouts, notes
@@ -191,11 +195,11 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information
 
 **JHU APL STEM Academy — Intro to Embedded Programming with Arduino**
 
-| Role            | Name                     |
-|:----------------|:-------------------------|
-| Lead Instructor | Brian McLaughlin         |
-| Co-Instructor   | *[Co-Instructor 1 Name]* |
-| Co-Instructor   | *[Co-Instructor 2 Name]* |
+| Role            | Name             |
+|:----------------|:-----------------|
+| Lead Instructor | Brian McLaughlin |
+| Co-Instructor   | AJ Rice          |
+| Co-Instructor   | Erik LaNeave     |
 
 - **Class Questions & Support:** Please ask during class sessions or reach out through the official APL STEM Academy program communication channels.
 - **Repository Issues (Typos / Broken Code):** Please open a [GitHub Issue][issues-url] so all three instructors can see and respond to it.

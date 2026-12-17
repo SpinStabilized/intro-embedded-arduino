@@ -6,9 +6,10 @@ All notable updates to the *Intro to Embedded Programming with Arduino* course r
 
 ### Planned
 
+- Week 01 cleanup before the start of the semester
 - Week 02 materials
 
-## [1.0.0] - 2026-02-XX
+## [2.0.0] - 2026-12-15
 
 ### Added
 

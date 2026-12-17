@@ -1,11 +1,22 @@
 /**
- * Blink Improved - Turns an LED on for one second, then off for one second, repeatedly.
+ * Blink (Annotated) - Turns an LED on for one second, then off for one second,
+ * repeatedly.
  *
  * Description
  * -----------
- * Most Arduinos, including the Arduino UNO have an on-board LED you can
- * control. On the UNO it is attached to digital pin 13. The constant, global,
- * variable LED_BUILTIN is set to the integer 13.
+ * Most Arduinos, including the Arduino UNO, have an on-board LED you can
+ * control. On the UNO it is attached to digital pin 13. The built-in constant
+ * LED_BUILTIN is defined as 13 for the UNO.
+ *
+ * Quick Syntax Notes
+ * ------------------
+ * - Comments: Everything between multi-line comment markers  or // after
+ *  (single line) is ignored by the compiler—it is written purely for humans.
+ * - Curly braces { ... }: Group lines of code into a block (such as the body
+ *   of setup() or loop()). Every opening '{' must have a matching '}'.
+ * - Semicolons (;): Mark the end of each C/C++ statement, like a period at
+ *   the end of a sentence. Missing a semicolon is one of the most common
+ *   compile errors!
  *
  * Notes
  * -----
@@ -21,7 +32,6 @@
  * In this example we utilize the built-in Arduino function pinMode() to
  * set the LED_BUILTIN pin, defined as pin 13 on the Arduino UNO, to output
  * mode since we are using the pin to output a voltage.
- *
  */
 void setup() {
   pinMode(LED_BUILTIN, OUTPUT); // Initialize digital pin LED_BUILTIN as an
@@ -30,7 +40,6 @@ void setup() {
                                 // to the built-in constant LED_BUILTIN by the
                                 // underlying Arduino software.
 }
-
 
 /**
  * The loop() function is called repeatedly forever except for the following
@@ -51,7 +60,6 @@ void setup() {
  *     sitting there for a long time while the board does nothing and it
  *     could feel like it stopped. But, in reality, it is just waiting.
  *   - Other advanced coding errors that we won't worry about for now.
- *
  */
 void loop() {
   digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage
@@ -60,7 +68,7 @@ void loop() {
                                     // these pins as logic level HIGH and LOW
                                     // where HIGH represents ON or TRUE and
                                     // LOW represents OFF or FALSE.
-  delay(1000);                      // wait for 1 second
+  delay(1000);                      // wait for 1 second (1000 milliseconds)
   digitalWrite(LED_BUILTIN, LOW);   // turn the LED off (logic level LOW)
   delay(1000);                      // wait for 1 second (1000 milliseconds)
 }
